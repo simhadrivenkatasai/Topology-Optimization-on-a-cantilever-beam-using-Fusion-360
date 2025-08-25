@@ -1,0 +1,2 @@
+# Topology-Optimization-on-a-cantilever-beam-using-Fusion-360
+This project explores the application of topology optimization to enhance the structural efficiency and material utilization of a cantilever beam used in an AC outdoor compressor. Topology optimization is a computational design technique aimed at minimizing material usage while preserving structural integrity under defined loading conditions. 
